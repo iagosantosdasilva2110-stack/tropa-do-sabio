@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tropa do Sábio — Corte 8</title>
+  <style>
+    :root{
+      --red:#b71c1c;
+      --dark:#2b0b0b;
+      --accent:#ff5252;
+      --glass: rgba(255,255,255,0.06);
+      --maxw:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#3b0d0d 0%, #120606 100%);color:#fff;min-height:100vh;display:flex;align-items:flex-start;justify-content:center;padding:32px}
+    .wrap{width:100%;max-width:var(--maxw)}
+    header{display:flex;gap:20px;align-items:center;justify-content:space-between;margin-bottom:24px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{
+      width:84px;
+      height:84px;
+      border-radius:12px;
+      background:url('https://cdn.discordapp.com/attachments/1416108106341027852/1431118858118500442/sabio-removebg-preview.png?ex=68fc40cc&is=68faef4c&hm=9ebf5148d6b065040684c93fff8ac11e4b3f993a1126553f781fe2de1a01ddfb&') center/cover no-repeat;
+      box-shadow:0 8px 30px rgba(0,0,0,0.6);
+    }
+    h1{margin:0;font-size:28px;letter-spacing:0.6px}
+    .sub{opacity:0.9;font-size:13px}
+    nav{display:flex;gap:10px;align-items:center}
+    .btn{background:var(--red);border:none;padding:10px 14px;border-radius:10px;color:white;font-weight:700;cursor:pointer;box-shadow:0 8px 20px rgba(183,28,28,0.25)}
+    .card{background:var(--glass);padding:18px;border-radius:12px;backdrop-filter: blur(6px);box-shadow:0 6px 30px rgba(0,0,0,0.6)}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-bottom:18px}
+    .hero-left{padding:18px}
+    .hero-right{display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;padding:18px}
+    .photo{width:100%;height:320px;border-radius:10px;object-fit:cover;display:block;border:4px solid rgba(255,255,255,0.06)}
+    .meta{display:flex;gap:12px;flex-direction:column}
+    .list{display:flex;flex-direction:column;gap:8px}
+    .tag{background:rgba(255,255,255,0.04);padding:8px 10px;border-radius:8px}
+    .role{font-weight:700}
+    footer{margin-top:20px;text-align:center;opacity:0.85;font-size:13px}
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .photo{height:260px}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+    }
+    .muted{opacity:0.85;font-size:13px}
+    a.discord-link{display:inline-block;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo"></div>
+        <div>
+          <h1>Tropa do Sábio <span class="muted"></span></h1>
+        </div>
+      </div>
+      <nav>
+        <a class="discord-link" id="discordInvite" href="https://discord.gg/kY3kq3FZ" target="_blank"><button class="btn">Entrar no Discord</button></a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <section class="hero">
+        <div class="hero-left">
+          <img id="mainPhoto" class="photo" src="https://cdn.discordapp.com/attachments/1416108106341027852/1431134176387797042/big.png?ex=68fc4f10&is=68fafd90&hm=bf96702760cd3ffe28fe0075eac375635d8c58e52d68f812acf21dde6fe2422e&" alt="Foto da Tropa do Sábio">
+
+          <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+            <div class="tag">Dono: <strong>GB</strong></div>
+          </div>
+        </div>
+
+        <aside class="hero-right">
+          <div class="meta">
+            <h3 style="margin:0">Equipe — Frentes </h3>
+            <div class="list">
+              <div class="tag"><span class="role">THS</span></div>
+              <div class="tag"><span class="role">BIG G</span></div>
+              <div class="tag"><span class="role">BX</span></div>
+              <div class="tag"><span class="role">MAURICIO</span></div>
+            </div>
+          </div>
+
+          <div style="width:100%">
+            <h4 style="margin:8px 0 6px">Sobre a Tropa</h4>
+            <p class="muted">Tropa do Sábio — Localizada no Corte 8. Comunicação, organização e respeito. Entrem no Discord para ficar ligado sobre a tropa.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section style="margin-top:16px">
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+        </div>
+      </section>
+    </main>
+
+    <footer class="muted">© Tropa do Sábio - Site oficial</footer>
+  </div>
+</body>
+</html>
